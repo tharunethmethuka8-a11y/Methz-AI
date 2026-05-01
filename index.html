@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Methz AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="shortcut icon" href="{{ url_for('static', filename='logo.png') }}">
+</head>
+<body>
+    <div class="container">
+        <aside class="sidebar">
+            <button class="new-chat-btn" onclick="window.location.href='/'">+ New Chat</button>
+            <div class="chat-list">
+                <div class="chat-item">Current Session</div>
+            </div>
+            <div style="margin-top: auto; font-size: 12px; color: #8b949e; text-align: center;">
+                Created by Methuka
+            </div>
+        </aside>
+
+        <main class="chat-area">
+            <div id="chatbox" class="chatbox">
+                <div class="message ai-msg">
+                    <img src="/static/logo.png" class="avatar">
+                    <div class="bubble">Welcome back! I am Methz AI. How can I help you?</div>
+                </div>
+            </div>
+
+            <div class="input-container">
+                <div class="input-wrapper">
+                    <input type="text" id="user-input" placeholder="Message Methz AI..." autocomplete="off">
+                    <button id="send-btn">
+                        <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"></path></svg>
+                    </button>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
